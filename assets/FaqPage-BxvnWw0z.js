@@ -1,4 +1,4 @@
-import{j as e}from"./index-DU2ltEG2.js";import{P as i,h as s}from"./ProsePage-Bc5xsN-5.js";function o(n){const t={a:"a",em:"em",h2:"h2",h3:"h3",li:"li",ol:"ol",p:"p",...n.components};return e.jsxs(e.Fragment,{children:[`
+import{j as e}from"./index-jd4Tsxcl.js";import{P as i,h as s}from"./ProsePage-iNpo61-B.js";function o(n){const t={a:"a",em:"em",h2:"h2",h3:"h3",li:"li",ol:"ol",p:"p",...n.components};return e.jsxs(e.Fragment,{children:[`
 `,e.jsx(t.h2,{children:"Participation"}),`
 `,e.jsx(t.h3,{children:"Why are the spots in the lecture limited?"}),`
 `,e.jsx(t.p,{children:'This lecture is a voluntary passion project of mine, which I teach instead of working on my own projects. I think we in Tübingen should do a better job of teaching the latest research and best practices in such a fast-moving field. I designed the lecture and exercises by asking myself: "What kind of lecture would I have liked to take before starting my PhD?"'}),`
@@ -21,6 +21,11 @@ import{j as e}from"./index-DU2ltEG2.js";import{P as i,h as s}from"./ProsePage-Bc
 `,e.jsx(t.h2,{children:"Tutorials"}),`
 `,e.jsx(t.h3,{children:"What will the tutorials look like? Will they be more of a discussion or hands-on work on the assignments?"}),`
 `,e.jsx(t.p,{children:"The current plan is to run the tutorials as a Socratic seminar, where you discuss the reflection questions, your own questions and your findings from the previous week's exercises. I am thinking about more interactive elements to add if this does not work out or is too monotonous for an entire tutorial."}),`
+`,e.jsx(t.h2,{children:"Christmas Kernel Cup"}),`
+`,e.jsx(t.h3,{children:"What is the Christmas Kernel Cup, and do I have to take part?"}),`
+`,e.jsx(t.p,{children:"The cup is an optional challenge for anyone curious about GPU kernels. You write a GPU kernel for UC3's H100 that computes the cross-entropy loss over bf16 logits and its gradient in one call, then make it as fast as you can while keeping it correct. You start from a working CuTe kernel written in the style of Bonus Chapter 3. Your entry shows up on a public leaderboard under a nickname of your choice."}),`
+`,e.jsx(t.p,{children:"It is not an official course competition. It has no effect on your grade or on your admission to the final project, and there are no deadlines you have to meet. The leaderboard stays open until 15 March 2027. On 15 December the instructor takes an informal look at the board, and the best entries at that point get a small prize from Australia."}),`
+`,e.jsxs(t.p,{children:["The rules and the setup are in the ",e.jsx(t.a,{href:"https://github.com/LLM-Engineering-26-27/kernel-cup#readme",children:"kit README"}),". The leaderboard itself is at ",e.jsx(t.a,{href:"https://kernelcup.strueber.dev",children:"kernelcup.strueber.dev"}),"."]}),`
 `,e.jsx(t.h2,{children:"The slides"}),`
 `,e.jsx(t.h3,{children:"The pictures on the slides are funny. Where do they come from?"}),`
 `,e.jsx(t.p,{children:"I thought the slides looked boring without any visualizations, so I decided to add copper engravings and woodcuts that show scenes from technology or science. You can find the source of each one in the References tab at the end of each lecture."}),`
