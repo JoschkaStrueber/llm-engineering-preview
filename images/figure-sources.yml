@@ -71,7 +71,7 @@
   lecture: week-09
   source_url: https://arxiv.org/abs/2602.12237
   source_figure: "Figure 2: the three-step offline mixing schema, swarm then regression then optimization"
-  treatment: "Course-authored three-panel method redraw; the predicted-versus-true scatter is a schematic shape with unlabelled axes rather than digitized source data, and no reported value or surrogate coefficient is presented."
+  treatment: "Course-authored three-panel method redraw, rebuilt 2026-11-27: a three-domain simplex with sampled proxy mixtures around the natural mix, a predicted-versus-measured BPB scatter on labeled axes, and the same simplex with surrogate contours and a repetition cap. All coordinates are schematic, not digitized source data, and no reported value or surrogate coefficient is presented."
   public_caption: "Adapted from Chen et al. (2026), Figure 2; proxy swarm, per-task surrogate, then optimization over the feasible set."
   redistribution: "No third-party figure asset or digitized source data is redistributed; the course-authored redraw retains only the three-step method structure, with attribution to the ICML 2026 paper."
 
@@ -82,6 +82,38 @@
   treatment: "Course-authored qualitative SVG curve redraw; the repetition counts are chosen for teaching and are not digitized from the source figure. The Study-mode caption states that the curve is illustrative, that the bottom 40% and the 7x cap are the report's example, and that the values in between are chosen for teaching."
   public_caption: "Illustrative redraw of OLMo 3 (2025), Figure 10; repetition rises with quality percentile, with the bottom 40% discarded and the top 5% repeated 7 times in the report's example. The 7x cap applies in general, but the curves are topic-specific, and the values in between are chosen for teaching."
   redistribution: "No third-party figure asset or digitized source data is redistributed; the course-authored redraw retains only the qualitative shape and its two boundaries, with attribution."
+- id: week-09-dclm-table-5-positive-class
+  lecture: week-09
+  source_url: https://arxiv.org/abs/2406.11794
+  source_figure: "Table 5: fastText classifier ablations, Core score by positive class at the 10% threshold (7B-1x)"
+  treatment: "Course-authored horizontal bar chart (PositiveClassBars) of four reported Core scores, 41.0, 37.5, 35.7 and 34.7; no source image is embedded."
+  public_caption: "After Li et al., 2024, Table 5."
+  redistribution: "No third-party figure asset is redistributed; the course chart presents four reported values with attribution."
+
+- id: week-09-nemotroncc-table-5-mmlu
+  lecture: week-09
+  source_url: https://arxiv.org/abs/2412.02595
+  source_figure: "Table 5: 8B models trained on 1T tokens; MMLU of DCLM 53.4, Nemotron-CC 53.0 and Nemotron-CC-HQ 59.0 (Figure 1 plots the same comparison)"
+  treatment: "Course-authored horizontal bar chart (NemotronMmlu) of three reported MMLU scores; no source image is embedded."
+  public_caption: "After Su et al., 2025, Table 5."
+  redistribution: "No third-party figure asset is redistributed; the course chart presents three reported values with attribution."
+
+- id: week-09-muennighoff-eq-5-repetition-value
+  lecture: week-09
+  source_url: https://arxiv.org/abs/2305.16264
+  source_figure: "Equation 5 and Appendix A: effective data D' = U + U R*(1 - exp(-R/R*)) with fitted R_D* = 15.387756"
+  treatment: "Course-authored curve (RepetitionValue) of D'/(U E) computed from the published fitted law; no measured points and no source image."
+  public_caption: "From Muennighoff et al., 2023, fitted law, Eq. (5)."
+  redistribution: "No third-party figure asset is redistributed; the course plot evaluates a published formula with attribution."
+
+- id: week-09-olmix-figure-14-solvers
+  lecture: week-09
+  source_url: https://proceedings.mlr.press/v306/chen26dd.html
+  source_figure: "Figure 14 (ICML 2026 version; Figure 8 in arXiv v1): downstream and predicted average task BPB across optimization solvers"
+  treatment: "Course-authored two-panel dot plot (SolverInversion) of the eight values printed in the figure (measured 0.7772, 0.7806, 0.7647, 0.7938; predicted 1.7167, 1.7183, 1.7257, 1.7231); zoomed axes carry break marks; no source image is embedded."
+  public_caption: "After Chen et al., 2026, Figure 14."
+  redistribution: "No third-party figure asset is redistributed; the course chart presents reported values with attribution."
+
 - id: week-01-hadsell-photo
   lecture: week-01
   source_url: https://www.ted.com/talks/raia_hadsell_the_ai_breakthroughs_we_ve_overlooked_and_how_they_re_transforming_science
