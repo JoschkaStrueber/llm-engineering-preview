@@ -1,1 +1,0 @@
-import{j as e,F as t}from"./index-D_X8RHjA.js";function l({src:r,alt:s,caption:a}){return e.jsx(t,{children:e.jsxs("figure",{className:"my-8",children:[e.jsx("div",{className:"rounded-lg border border-gray-700 bg-white p-3",children:e.jsx("img",{src:r,alt:s,className:"h-auto w-full"})}),e.jsx("figcaption",{className:"mt-2 text-sm text-gray-400",children:a})]})})}export{l as P};
